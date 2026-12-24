@@ -1,0 +1,66 @@
+{
+  "schema": "pc-candidate-v1",
+  "problem_id": "PC-004883",
+  "title": "Exact hyperfine identifiability, unit-gain common-mode trap-shift leakage, and rank-deficiency thresholds for trapped 229Th3+",
+  "status": "partially_resolved",
+  "contribution_type": "exact_rational_hyperfine_identifiability_common_mode_leakage_theorem_and_synthetic_archive_audit",
+  "arithmetic": "exact_python_fractions_and_stdlib_zero_external_dependencies",
+  "theorem_1_common_mode_leakage": {
+    "electronic_state": "5f 2F_{5/2} (J = 5/2)",
+    "nuclear_ground_spin": "I_g = 5/2+ (F_g = 0..5)",
+    "nuclear_isomer_spin": "I_e = 3/2+ (F_e = 1..4)",
+    "allowed_m1_lines": 12,
+    "parameters": ["nu_0", "A_e", "B_e", "A_g", "B_g"],
+    "unit_gain_identity": "w^T 1_m = 1 identically for every full-rank subset S (|S| >= 5)",
+    "exact_mse_law": "RMSE_exact = sqrt(sigma^2 * ||w||_2^2 + a^2)",
+    "full_12_norm_w_sq_exact": "1910856611/11922083712",
+    "full_12_norm_w_float": 0.400348279192
+  },
+  "theorem_2_subset_rank_enumeration": {
+    "k_range": "0..7",
+    "total_subsets_checked": 3306,
+    "all_full_rank_for_m_ge_7": true,
+    "first_rank_deficient_m": 6,
+    "by_dropped_k": [
+      {"k": 0, "m": 12, "total": 1, "full_rank": 1, "deficient": 0, "min_norm_w": 0.400348, "max_norm_w": 0.400348},
+      {"k": 1, "m": 11, "total": 12, "full_rank": 12, "deficient": 0, "min_norm_w": 0.401150, "max_norm_w": 0.972275},
+      {"k": 2, "m": 10, "total": 66, "full_rank": 66, "deficient": 0, "min_norm_w": 0.402673, "max_norm_w": 1.525434},
+      {"k": 3, "m": 9, "total": 220, "full_rank": 220, "deficient": 0, "min_norm_w": 0.404950, "max_norm_w": 4.787804},
+      {"k": 4, "m": 8, "total": 495, "full_rank": 495, "deficient": 0, "min_norm_w": 0.412060, "max_norm_w": 6.120306},
+      {"k": 5, "m": 7, "total": 792, "full_rank": 792, "deficient": 0, "min_norm_w": 0.420084, "max_norm_w": 23.722240},
+      {"k": 6, "m": 6, "total": 924, "full_rank": 914, "deficient": 10, "min_norm_w": 0.436628, "max_norm_w": 38.251866},
+      {"k": 7, "m": 5, "total": 792, "full_rank": 718, "deficient": 74, "min_norm_w": 0.476776, "max_norm_w": 139.374638}
+    ]
+  },
+  "results_audit": {
+    "files": [
+      "results_0.json.gz",
+      "results_1.json.gz",
+      "results_2.json.gz",
+      "results_3.json.gz",
+      "results_4.json.gz"
+    ],
+    "records_verified": 5120,
+    "deficient_rows": 0,
+    "max_unit_gain_err": 9.326e-14,
+    "max_rel_statistical_hz_err": 2.418e-14,
+    "rms_ratio_mean": 0.999669,
+    "rms_ratio_std": 0.015649,
+    "rms_ratio_expected_std": 0.015625,
+    "experimental_nu0_claimed": false
+  },
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 sh verify.sh",
+    "check_output_sha256": "d96e9c779b1921f3968b9e809494265f0454deeb9a67fdf375433d80b95e4511",
+    "byte_identical_two_runs": true,
+    "tamper_tests_rejected": 12,
+    "tamper_tests_total": 12
+  },
+  "literature_references": [
+    "https://doi.org/10.1209/epl/i2003-00210-x",
+    "https://arxiv.org/abs/2503.20984",
+    "https://arxiv.org/abs/2508.01499",
+    "https://arxiv.org/abs/2606.11048",
+    "https://arxiv.org/abs/2604.27614"
+  ]
+}

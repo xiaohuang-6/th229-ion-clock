@@ -1,0 +1,55 @@
+{
+  "problem_id": "PC-004883",
+  "compression": "gzip -9 -n (mtime=0)",
+  "files": {
+    "problem.json.gz": {
+      "source_name": "problem.json",
+      "raw_bytes": 3286,
+      "raw_sha256": "044fec298439490ad51944ea55d9d4456bb02d01ca1794ed8e3093cc18e022d2",
+      "gz_bytes": 1228,
+      "gz_sha256": "223a87050a806f49ed17966c3d8381feb05cb4856f162ecf9988a6e5ab9f2bb7"
+    },
+    "solve.py.gz": {
+      "source_name": "solve.py",
+      "raw_bytes": 1589,
+      "raw_sha256": "0b59c00aef8ca6004993a1b4eeabc2d2656b46f9005724ef6d209c54c9463fc0",
+      "gz_bytes": 929,
+      "gz_sha256": "3c4a70c7cb7b87a60b4e77640bf04fea83681c798229503188254e5e4a84cade"
+    },
+    "results_0.json.gz": {
+      "source_name": "results_0.json",
+      "raw_bytes": 195196,
+      "raw_sha256": "16456ccc342520833503432cd5abb26c3ff3c20440d9539687877b357fb04935",
+      "gz_bytes": 33213,
+      "gz_sha256": "2df6c39c10c71b6705bb50e7b1394f4343d4537169f74175ad0ff99176c62454"
+    },
+    "results_1.json.gz": {
+      "source_name": "results_1.json",
+      "raw_bytes": 191877,
+      "raw_sha256": "3553056ba8a012118db23de3c7f2df301528e6aa7f198e61ef875d7165264817",
+      "gz_bytes": 38012,
+      "gz_sha256": "0396a438d3c4ac8d11a1ca0119196963cebe83e79a57469046dd5714bcda365e"
+    },
+    "results_2.json.gz": {
+      "source_name": "results_2.json",
+      "raw_bytes": 188612,
+      "raw_sha256": "f4f2fe1fda6589a10509c261aa4b01436a567dd64694a3f4ebd0b4441e4d1d87",
+      "gz_bytes": 39332,
+      "gz_sha256": "a5e8629e89f3aa120e891883ff976c87a546f58dc8696c7edbbfd1d16eabdbb0"
+    },
+    "results_3.json.gz": {
+      "source_name": "results_3.json",
+      "raw_bytes": 185335,
+      "raw_sha256": "6fd8f693a8a3b3782e815778582a5aece86e63a6b732b8ea61d32ddc0a384d87",
+      "gz_bytes": 38949,
+      "gz_sha256": "1196bba72026be04434e46141fcd495d0eab97097012c3656051431a733ba25d"
+    },
+    "results_4.json.gz": {
+      "source_name": "results_4.json",
+      "raw_bytes": 182009,
+      "raw_sha256": "446b3ae29d2f4512e7438d9d36b3b935d1369553a5d91e8656cdc0f675453ea7",
+      "gz_bytes": 38398,
+      "gz_sha256": "1c05a42607b08120331624274df64642de9158cf7dc8b9fb0d88f0b76c45f3ac"
+    }
+  }
+}

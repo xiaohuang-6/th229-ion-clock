@@ -1,0 +1,18 @@
+PC-004883 verification (pure Python stdlib)
+[PASS] manifest: 7/7 gzipped source artifacts SHA-256 verified
+[PASS] hyperfine centroid sum rules: sum (2F+1)c_A = sum (2F+1)c_B = 0 for I_g=5/2, I_e=3/2
+[PASS] Theorem 1 (exact rational): rank=5, w^T 1=1, w^T c_{A,B}^{(e,g)}=0, ||w_full||_2^2=1910856611/11922083712 (0.400348279192)
+[PASS] Theorem 2 (exact subset enumeration, k=0..7, 3,306 subsets):
+       k=0 (m=12): total=  1, full_rank=  1, deficient=  0, ||w||_2=[0.400348, 0.400348]
+       k=1 (m=11): total= 12, full_rank= 12, deficient=  0, ||w||_2=[0.401150, 0.972275]
+       k=2 (m=10): total= 66, full_rank= 66, deficient=  0, ||w||_2=[0.402673, 1.525434]
+       k=3 (m= 9): total=220, full_rank=220, deficient=  0, ||w||_2=[0.404950, 4.787804]
+       k=4 (m= 8): total=495, full_rank=495, deficient=  0, ||w||_2=[0.412060, 6.120306]
+       k=5 (m= 7): total=792, full_rank=792, deficient=  0, ||w||_2=[0.420084, 23.722240]
+       k=6 (m= 6): total=924, full_rank=914, deficient= 10, ||w||_2=[0.436628, 38.251866]
+       k=7 (m= 5): total=792, full_rank=718, deficient= 74, ||w||_2=[0.476776, 139.374638]
+[PASS] Theorem 3 (dataset audit): 5120/5120 rows verified across results_0..4.json.gz
+       max |w^T 1 - 1|=8.948e-14, max rel stat err=2.418e-14
+       rms/sqrt(stat^2+common^2): mean=0.999669, std=0.015649 (expected 0.015625), range=[0.94588, 1.06460]
+[PASS] fail-closed tamper tests: 12/12 rejected
+VERDICT: ALL CHECKS PASSED
